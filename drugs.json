@@ -1,0 +1,2545 @@
+[
+  {
+    "id": "paracetamol",
+    "inn_name": "Paracetamol (Acetaminophen)",
+    "aliases": [
+      "Panadol",
+      "Tylenol",
+      "Calpol",
+      "Febridol"
+    ],
+    "category": "Analgesic / Antipyretic",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 15.0,
+        "frequency_hours": 6,
+        "max_single_mg": 1000.0,
+        "max_daily_mg_per_kg": 60.0,
+        "min_age_months": 1,
+        "pediatric_warning": ""
+      },
+      "adult": {
+        "fixed_single_mg": 1000.0,
+        "frequency_hours": 6,
+        "max_daily_mg": 4000.0
+      }
+    },
+    "presets": [
+      {
+        "label": "Pediatric Syrup (120 mg / 5 mL)",
+        "mg": 120.0,
+        "vol": 5.0,
+        "unit": "mL"
+      },
+      {
+        "label": "Junior Suspension (250 mg / 5 mL)",
+        "mg": 250.0,
+        "vol": 5.0,
+        "unit": "mL"
+      },
+      {
+        "label": "Adult Tablet (500 mg)",
+        "mg": 500.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      },
+      {
+        "label": "IV Infusion (1000 mg / 100 mL)",
+        "mg": 1000.0,
+        "vol": 100.0,
+        "unit": "mL"
+      }
+    ],
+    "monograph": {
+      "indications": [
+        "Mild to moderate pain",
+        "Fever / pyrexia",
+        "Headache and post-operative pain"
+      ],
+      "contraindications": [
+        "Severe active liver disease or acute hepatic failure",
+        "Known hypersensitivity to paracetamol"
+      ],
+      "side_effects": [
+        "Rare at therapeutic doses",
+        "Mild nausea or rash (uncommon)"
+      ],
+      "adverse_effects": [
+        "Severe hepatotoxicity / liver necrosis in overdose",
+        "Stevens-Johnson syndrome (very rare)",
+        "Thrombocytopenia (rare)"
+      ]
+    }
+  },
+  {
+    "id": "ibuprofen",
+    "inn_name": "Ibuprofen",
+    "aliases": [
+      "Brufen",
+      "Advil",
+      "Nurofen",
+      "Ibugesic"
+    ],
+    "category": "NSAID (Analgesic / Anti-inflammatory)",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 10.0,
+        "frequency_hours": 8,
+        "max_single_mg": 400.0,
+        "max_daily_mg_per_kg": 30.0,
+        "min_age_months": 6,
+        "pediatric_warning": "Ensure adequate hydration; avoid in dehydrated children due to acute kidney injury risk."
+      },
+      "adult": {
+        "fixed_single_mg": 400.0,
+        "frequency_hours": 8,
+        "max_daily_mg": 1200.0
+      }
+    },
+    "presets": [
+      {
+        "label": "Pediatric Suspension (100 mg / 5 mL)",
+        "mg": 100.0,
+        "vol": 5.0,
+        "unit": "mL"
+      },
+      {
+        "label": "Tablet (200 mg)",
+        "mg": 200.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      },
+      {
+        "label": "Tablet (400 mg)",
+        "mg": 400.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      }
+    ],
+    "monograph": {
+      "indications": [
+        "Mild to moderate inflammatory pain",
+        "Fever / pyrexia",
+        "Musculoskeletal pain and dysmenorrhea"
+      ],
+      "contraindications": [
+        "Active peptic ulceration or GI bleeding",
+        "Severe heart or renal failure",
+        "NSAID-induced asthma",
+        "Third trimester of pregnancy",
+        "Infants under 6 months"
+      ],
+      "side_effects": [
+        "Dyspepsia and heartburn",
+        "Nausea and epigastric pain",
+        "Dizziness"
+      ],
+      "adverse_effects": [
+        "Gastrointestinal hemorrhage or perforation",
+        "Acute kidney injury",
+        "Increased thrombotic cardiovascular risk"
+      ]
+    }
+  },
+  {
+    "id": "diclofenac",
+    "inn_name": "Diclofenac Sodium",
+    "aliases": [
+      "Voltaren",
+      "Olfen",
+      "Diclogesic"
+    ],
+    "category": "NSAID (Analgesic / Anti-inflammatory)",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 1.0,
+        "frequency_hours": 8,
+        "max_single_mg": 50.0,
+        "max_daily_mg_per_kg": 3.0,
+        "min_age_months": 12,
+        "pediatric_warning": "Avoid in children under 1 year and in dehydrated patients."
+      },
+      "adult": {
+        "fixed_single_mg": 50.0,
+        "frequency_hours": 8,
+        "max_daily_mg": 150.0
+      }
+    },
+    "presets": [
+      {
+        "label": "Tablet (50 mg)",
+        "mg": 50.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      },
+      {
+        "label": "IM Injection (75 mg / 3 mL)",
+        "mg": 75.0,
+        "vol": 3.0,
+        "unit": "mL"
+      }
+    ],
+    "monograph": {
+      "indications": [
+        "Moderate musculoskeletal and post-operative pain",
+        "Renal colic and acute gout",
+        "Rheumatoid arthritis and osteoarthritis"
+      ],
+      "contraindications": [
+        "Active GI bleeding or peptic ulcer",
+        "Severe heart failure or ischemic heart disease",
+        "Severe hepatic or renal impairment",
+        "Third trimester of pregnancy"
+      ],
+      "side_effects": [
+        "Epigastric discomfort and nausea",
+        "Headache and dizziness",
+        "Injection site pain (IM)"
+      ],
+      "adverse_effects": [
+        "GI ulceration and perforation",
+        "Acute renal failure",
+        "Hepatotoxicity and cardiovascular events"
+      ]
+    }
+  },
+  {
+    "id": "morphine",
+    "inn_name": "Morphine Sulfate",
+    "aliases": [
+      "MST Continus",
+      "Oramorph"
+    ],
+    "category": "Opioid Analgesic (Controlled)",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 0.1,
+        "frequency_hours": 4,
+        "max_single_mg": 10.0,
+        "max_daily_mg_per_kg": 0.6,
+        "min_age_months": 1,
+        "pediatric_warning": "High-alert medication: monitor respiratory rate and sedation level closely; have Naloxone available."
+      },
+      "adult": {
+        "fixed_single_mg": 10.0,
+        "frequency_hours": 4,
+        "max_daily_mg": 60.0
+      }
+    },
+    "presets": [
+      {
+        "label": "IV/IM Injection (10 mg / 1 mL)",
+        "mg": 10.0,
+        "vol": 1.0,
+        "unit": "mL"
+      },
+      {
+        "label": "Oral Solution (10 mg / 5 mL)",
+        "mg": 10.0,
+        "vol": 5.0,
+        "unit": "mL"
+      }
+    ],
+    "monograph": {
+      "indications": [
+        "Severe acute pain (trauma or post-operative)",
+        "Myocardial infarction pain",
+        "Acute pulmonary edema and palliative care"
+      ],
+      "contraindications": [
+        "Acute respiratory depression",
+        "Paralytic ileus or acute abdomen",
+        "Raised intracranial pressure or head injury",
+        "Severe bronchial asthma"
+      ],
+      "side_effects": [
+        "Constipation and nausea",
+        "Drowsiness and sedation",
+        "Pruritus and urinary retention"
+      ],
+      "adverse_effects": [
+        "Life-threatening respiratory depression",
+        "Severe hypotension and bradycardia",
+        "Physical dependence and tolerance"
+      ]
+    }
+  },
+  {
+    "id": "amoxicillin",
+    "inn_name": "Amoxicillin",
+    "aliases": [
+      "Amoxil",
+      "Ospamox",
+      "Moxypen"
+    ],
+    "category": "Antibacterial (Penicillin)",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 15.0,
+        "frequency_hours": 8,
+        "max_single_mg": 500.0,
+        "max_daily_mg_per_kg": 90.0,
+        "min_age_months": 1,
+        "pediatric_warning": ""
+      },
+      "adult": {
+        "fixed_single_mg": 500.0,
+        "frequency_hours": 8,
+        "max_daily_mg": 3000.0
+      }
+    },
+    "presets": [
+      {
+        "label": "Suspension (125 mg / 5 mL)",
+        "mg": 125.0,
+        "vol": 5.0,
+        "unit": "mL"
+      },
+      {
+        "label": "Suspension (250 mg / 5 mL)",
+        "mg": 250.0,
+        "vol": 5.0,
+        "unit": "mL"
+      },
+      {
+        "label": "Dispersible Tablet (250 mg)",
+        "mg": 250.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      },
+      {
+        "label": "Capsule (500 mg)",
+        "mg": 500.0,
+        "vol": 1.0,
+        "unit": "capsule"
+      }
+    ],
+    "monograph": {
+      "indications": [
+        "Community-acquired pneumonia",
+        "Acute otitis media and sinusitis",
+        "Streptococcal pharyngitis",
+        "Uncomplicated urinary tract infections"
+      ],
+      "contraindications": [
+        "Severe hypersensitivity to penicillins or beta-lactams",
+        "Infectious mononucleosis (high rash risk)"
+      ],
+      "side_effects": [
+        "Diarrhea and loose stools",
+        "Nausea and abdominal discomfort",
+        "Oral or vaginal candidiasis"
+      ],
+      "adverse_effects": [
+        "Anaphylactic shock / angioedema",
+        "Clostridioides difficile colitis",
+        "Stevens-Johnson syndrome (rare)"
+      ]
+    }
+  },
+  {
+    "id": "amoxicillin-clavulanate",
+    "inn_name": "Amoxicillin + Clavulanic Acid",
+    "aliases": [
+      "Augmentin",
+      "Clavam",
+      "Curam"
+    ],
+    "category": "Antibacterial (Beta-lactam Inhibitor)",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 15.0,
+        "frequency_hours": 8,
+        "max_single_mg": 500.0,
+        "max_daily_mg_per_kg": 45.0,
+        "min_age_months": 1,
+        "pediatric_warning": "Calculate based on the amoxicillin component."
+      },
+      "adult": {
+        "fixed_single_mg": 500.0,
+        "frequency_hours": 8,
+        "max_daily_mg": 1500.0
+      }
+    },
+    "presets": [
+      {
+        "label": "Suspension 125/31.25 mg (125 mg Amox)",
+        "mg": 125.0,
+        "vol": 5.0,
+        "unit": "mL"
+      },
+      {
+        "label": "Suspension 250/62.5 mg (250 mg Amox)",
+        "mg": 250.0,
+        "vol": 5.0,
+        "unit": "mL"
+      },
+      {
+        "label": "Tablet 500/125 mg (500 mg Amox)",
+        "mg": 500.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      }
+    ],
+    "monograph": {
+      "indications": [
+        "Moderate-to-severe respiratory tract infections",
+        "Animal and human bite wounds",
+        "Complicated UTIs and skin infections"
+      ],
+      "contraindications": [
+        "Severe penicillin allergy",
+        "History of Augmentin-associated cholestatic jaundice"
+      ],
+      "side_effects": [
+        "Diarrhea",
+        "Nausea and vomiting",
+        "Mucocutaneous candidiasis"
+      ],
+      "adverse_effects": [
+        "Anaphylaxis",
+        "Cholestatic hepatitis / liver injury",
+        "Clostridioides difficile colitis"
+      ]
+    }
+  },
+  {
+    "id": "ampicillin",
+    "inn_name": "Ampicillin",
+    "aliases": [
+      "Penbritin",
+      "Ampiclox (component)"
+    ],
+    "category": "Antibacterial (Penicillin)",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 50.0,
+        "frequency_hours": 6,
+        "max_single_mg": 2000.0,
+        "max_daily_mg_per_kg": 200.0,
+        "min_age_months": 0,
+        "pediatric_warning": "First-line with Gentamicin for neonatal sepsis and pediatric meningitis."
+      },
+      "adult": {
+        "fixed_single_mg": 1000.0,
+        "frequency_hours": 6,
+        "max_daily_mg": 8000.0
+      }
+    },
+    "presets": [
+      {
+        "label": "Reconstituted IV/IM Vial (500 mg / 5 mL)",
+        "mg": 500.0,
+        "vol": 5.0,
+        "unit": "mL"
+      },
+      {
+        "label": "Capsule (500 mg)",
+        "mg": 500.0,
+        "vol": 1.0,
+        "unit": "capsule"
+      }
+    ],
+    "monograph": {
+      "indications": [
+        "Neonatal sepsis (with Gentamicin)",
+        "Bacterial meningitis",
+        "Severe pneumonia and enteric fever"
+      ],
+      "contraindications": [
+        "Severe penicillin hypersensitivity",
+        "Infectious mononucleosis"
+      ],
+      "side_effects": [
+        "Diarrhea and nausea",
+        "Maculopapular skin rash"
+      ],
+      "adverse_effects": [
+        "Anaphylaxis / angioedema",
+        "Seizures with very high IV doses in renal failure",
+        "Clostridioides difficile diarrhea"
+      ]
+    }
+  },
+  {
+    "id": "flucloxacillin",
+    "inn_name": "Flucloxacillin",
+    "aliases": [
+      "Floxapen",
+      "Flucamox"
+    ],
+    "category": "Antibacterial (Anti-staphylococcal Penicillin)",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 12.5,
+        "frequency_hours": 6,
+        "max_single_mg": 500.0,
+        "max_daily_mg_per_kg": 100.0,
+        "min_age_months": 1,
+        "pediatric_warning": ""
+      },
+      "adult": {
+        "fixed_single_mg": 500.0,
+        "frequency_hours": 6,
+        "max_daily_mg": 4000.0
+      }
+    },
+    "presets": [
+      {
+        "label": "Oral Suspension (125 mg / 5 mL)",
+        "mg": 125.0,
+        "vol": 5.0,
+        "unit": "mL"
+      },
+      {
+        "label": "Capsule (250 mg)",
+        "mg": 250.0,
+        "vol": 1.0,
+        "unit": "capsule"
+      },
+      {
+        "label": "Capsule (500 mg)",
+        "mg": 500.0,
+        "vol": 1.0,
+        "unit": "capsule"
+      },
+      {
+        "label": "IV Vial (500 mg / 5 mL)",
+        "mg": 500.0,
+        "vol": 5.0,
+        "unit": "mL"
+      }
+    ],
+    "monograph": {
+      "indications": [
+        "Staphylococcal skin and soft tissue infections (cellulitis or abscesses)",
+        "Osteomyelitis and septic arthritis",
+        "Staphylococcal pneumonia and endocarditis"
+      ],
+      "contraindications": [
+        "Penicillin hypersensitivity",
+        "History of flucloxacillin-associated jaundice"
+      ],
+      "side_effects": [
+        "Nausea and diarrhea",
+        "Mild skin rash"
+      ],
+      "adverse_effects": [
+        "Cholestatic hepatitis (may appear weeks after stopping)",
+        "Anaphylaxis",
+        "Neutropenia"
+      ]
+    }
+  },
+  {
+    "id": "ceftriaxone",
+    "inn_name": "Ceftriaxone",
+    "aliases": [
+      "Rocephin",
+      "Powercef"
+    ],
+    "category": "Antibacterial (3rd-Gen Cephalosporin)",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 50.0,
+        "frequency_hours": 24,
+        "max_single_mg": 2000.0,
+        "max_daily_mg_per_kg": 100.0,
+        "min_age_months": 1,
+        "pediatric_warning": "CONTRAINDICATED in hyperbilirubinemic or premature neonates; never mix with calcium-containing IV fluids (e.g. Ringer's Lactate)."
+      },
+      "adult": {
+        "fixed_single_mg": 1000.0,
+        "frequency_hours": 24,
+        "max_daily_mg": 4000.0
+      }
+    },
+    "presets": [
+      {
+        "label": "IV/IM Vial (1000 mg / 10 mL)",
+        "mg": 1000.0,
+        "vol": 10.0,
+        "unit": "mL"
+      },
+      {
+        "label": "IM Vial (250 mg / 2 mL)",
+        "mg": 250.0,
+        "vol": 2.0,
+        "unit": "mL"
+      }
+    ],
+    "monograph": {
+      "indications": [
+        "Bacterial meningitis and severe sepsis",
+        "Severe pneumonia and pyelonephritis",
+        "Typhoid fever and gonorrhea"
+      ],
+      "contraindications": [
+        "Severe cephalosporin allergy or penicillin anaphylaxis",
+        "Premature neonates <41 weeks postmenstrual age",
+        "Neonates receiving IV calcium solutions"
+      ],
+      "side_effects": [
+        "Pain at IM injection site or IV phlebitis",
+        "Diarrhea and nausea",
+        "Transient liver enzyme rise"
+      ],
+      "adverse_effects": [
+        "Anaphylaxis",
+        "Biliary pseudolithiasis (gallbladder sludge)",
+        "Immune-mediated hemolytic anemia"
+      ]
+    }
+  },
+  {
+    "id": "cefixime",
+    "inn_name": "Cefixime",
+    "aliases": [
+      "Suprax",
+      "Taxim-O"
+    ],
+    "category": "Antibacterial (Oral 3rd-Gen Cephalosporin)",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 4.0,
+        "frequency_hours": 12,
+        "max_single_mg": 200.0,
+        "max_daily_mg_per_kg": 8.0,
+        "min_age_months": 6,
+        "pediatric_warning": ""
+      },
+      "adult": {
+        "fixed_single_mg": 200.0,
+        "frequency_hours": 12,
+        "max_daily_mg": 400.0
+      }
+    },
+    "presets": [
+      {
+        "label": "Oral Suspension (100 mg / 5 mL)",
+        "mg": 100.0,
+        "vol": 5.0,
+        "unit": "mL"
+      },
+      {
+        "label": "Tablet (200 mg)",
+        "mg": 200.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      },
+      {
+        "label": "Tablet (400 mg)",
+        "mg": 400.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      }
+    ],
+    "monograph": {
+      "indications": [
+        "Uncomplicated typhoid fever (step-down therapy)",
+        "Uncomplicated gonorrhea (400 mg single dose)",
+        "Acute otitis media and UTIs"
+      ],
+      "contraindications": [
+        "Severe cephalosporin or penicillin hypersensitivity"
+      ],
+      "side_effects": [
+        "Diarrhea and loose stools",
+        "Abdominal pain and nausea",
+        "Headache"
+      ],
+      "adverse_effects": [
+        "Anaphylaxis",
+        "Clostridioides difficile colitis",
+        "Severe cutaneous adverse reactions"
+      ]
+    }
+  },
+  {
+    "id": "azithromycin",
+    "inn_name": "Azithromycin",
+    "aliases": [
+      "Zithromax",
+      "Azee",
+      "Zomax"
+    ],
+    "category": "Antibacterial (Macrolide)",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 10.0,
+        "frequency_hours": 24,
+        "max_single_mg": 500.0,
+        "max_daily_mg_per_kg": 10.0,
+        "min_age_months": 6,
+        "pediatric_warning": "Once-daily dosing for 3 to 5 days depending on indication."
+      },
+      "adult": {
+        "fixed_single_mg": 500.0,
+        "frequency_hours": 24,
+        "max_daily_mg": 500.0
+      }
+    },
+    "presets": [
+      {
+        "label": "Oral Suspension (200 mg / 5 mL)",
+        "mg": 200.0,
+        "vol": 5.0,
+        "unit": "mL"
+      },
+      {
+        "label": "Tablet (250 mg)",
+        "mg": 250.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      },
+      {
+        "label": "Tablet (500 mg)",
+        "mg": 500.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      }
+    ],
+    "monograph": {
+      "indications": [
+        "Atypical pneumonia",
+        "Chlamydial urethritis/cervicitis and trachoma",
+        "Enteric fever (typhoid) and cholera"
+      ],
+      "contraindications": [
+        "Hypersensitivity to macrolides",
+        "History of azithromycin-induced cholestatic jaundice"
+      ],
+      "side_effects": [
+        "Nausea and abdominal cramps",
+        "Loose stools",
+        "Headache"
+      ],
+      "adverse_effects": [
+        "QT interval prolongation and Torsades de Pointes",
+        "Fulminant hepatitis (rare)",
+        "Pyloric stenosis in neonates"
+      ]
+    }
+  },
+  {
+    "id": "erythromycin",
+    "inn_name": "Erythromycin",
+    "aliases": [
+      "Erythrocin",
+      "E-Mycin"
+    ],
+    "category": "Antibacterial (Macrolide)",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 10.0,
+        "frequency_hours": 6,
+        "max_single_mg": 500.0,
+        "max_daily_mg_per_kg": 50.0,
+        "min_age_months": 1,
+        "pediatric_warning": ""
+      },
+      "adult": {
+        "fixed_single_mg": 500.0,
+        "frequency_hours": 6,
+        "max_daily_mg": 2000.0
+      }
+    },
+    "presets": [
+      {
+        "label": "Oral Suspension (125 mg / 5 mL)",
+        "mg": 125.0,
+        "vol": 5.0,
+        "unit": "mL"
+      },
+      {
+        "label": "Tablet (250 mg)",
+        "mg": 250.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      },
+      {
+        "label": "Tablet (500 mg)",
+        "mg": 500.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      }
+    ],
+    "monograph": {
+      "indications": [
+        "Respiratory infections in penicillin-allergic patients",
+        "Pertussis (whooping cough) and diphtheria",
+        "Chlamydial conjunctivitis/pneumonia in infants"
+      ],
+      "contraindications": [
+        "Macrolide hypersensitivity",
+        "Concurrent use with ergot alkaloids or QT-prolonging drugs"
+      ],
+      "side_effects": [
+        "Epigastric cramps and nausea",
+        "Vomiting and diarrhea"
+      ],
+      "adverse_effects": [
+        "QT prolongation and ventricular arrhythmias",
+        "Cholestatic hepatitis",
+        "Reversible hearing loss at high doses"
+      ]
+    }
+  },
+  {
+    "id": "ciprofloxacin",
+    "inn_name": "Ciprofloxacin",
+    "aliases": [
+      "Cipro",
+      "Ciproxin",
+      "Ciplox"
+    ],
+    "category": "Antibacterial (Fluoroquinolone)",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 10.0,
+        "frequency_hours": 12,
+        "max_single_mg": 500.0,
+        "max_daily_mg_per_kg": 20.0,
+        "min_age_months": 216,
+        "pediatric_warning": "Avoid in patients under 18 years due to tendon/arthropathy risk unless no safer alternative exists."
+      },
+      "adult": {
+        "fixed_single_mg": 500.0,
+        "frequency_hours": 12,
+        "max_daily_mg": 1500.0
+      }
+    },
+    "presets": [
+      {
+        "label": "Oral Suspension (250 mg / 5 mL)",
+        "mg": 250.0,
+        "vol": 5.0,
+        "unit": "mL"
+      },
+      {
+        "label": "Tablet (250 mg)",
+        "mg": 250.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      },
+      {
+        "label": "Tablet (500 mg)",
+        "mg": 500.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      }
+    ],
+    "monograph": {
+      "indications": [
+        "Complicated UTIs and acute pyelonephritis",
+        "Shigellosis and typhoid fever",
+        "Severe Gram-negative infections"
+      ],
+      "contraindications": [
+        "Fluoroquinolone hypersensitivity",
+        "History of fluoroquinolone tendinopathy",
+        "Pregnancy and breastfeeding"
+      ],
+      "side_effects": [
+        "Nausea and diarrhea",
+        "Headache and restlessness",
+        "Photosensitivity rash"
+      ],
+      "adverse_effects": [
+        "Tendinitis and Achilles tendon rupture",
+        "Irreversible peripheral neuropathy",
+        "QT prolongation and aortic aneurysm rupture"
+      ]
+    }
+  },
+  {
+    "id": "metronidazole",
+    "inn_name": "Metronidazole",
+    "aliases": [
+      "Flagyl",
+      "Metrogyl",
+      "Elyzol"
+    ],
+    "category": "Antibacterial / Antiprotozoal",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 7.5,
+        "frequency_hours": 8,
+        "max_single_mg": 400.0,
+        "max_daily_mg_per_kg": 30.0,
+        "min_age_months": 1,
+        "pediatric_warning": "Higher doses (10–15 mg/kg TID) are used for amoebiasis or giardiasis."
+      },
+      "adult": {
+        "fixed_single_mg": 400.0,
+        "frequency_hours": 8,
+        "max_daily_mg": 2400.0
+      }
+    },
+    "presets": [
+      {
+        "label": "Oral Suspension (200 mg / 5 mL)",
+        "mg": 200.0,
+        "vol": 5.0,
+        "unit": "mL"
+      },
+      {
+        "label": "Tablet (200 mg)",
+        "mg": 200.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      },
+      {
+        "label": "Tablet (400 mg)",
+        "mg": 400.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      },
+      {
+        "label": "IV Infusion (500 mg / 100 mL)",
+        "mg": 500.0,
+        "vol": 100.0,
+        "unit": "mL"
+      }
+    ],
+    "monograph": {
+      "indications": [
+        "Anaerobic bacterial infections",
+        "Amoebiasis and giardiasis",
+        "Trichomoniasis and bacterial vaginosis"
+      ],
+      "contraindications": [
+        "Nitroimidazole hypersensitivity",
+        "Alcohol use during and 48h after therapy (disulfiram reaction)",
+        "First trimester of pregnancy (high dose)"
+      ],
+      "side_effects": [
+        "Metallic taste in mouth",
+        "Nausea and anorexia",
+        "Darkening of urine (harmless)"
+      ],
+      "adverse_effects": [
+        "Peripheral neuropathy with prolonged use",
+        "Encephalopathy and seizures",
+        "Leukopenia / neutropenia"
+      ]
+    }
+  },
+  {
+    "id": "gentamicin",
+    "inn_name": "Gentamicin",
+    "aliases": [
+      "Garamycin",
+      "Cidomycin"
+    ],
+    "category": "Antibacterial (Aminoglycoside)",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 5.0,
+        "frequency_hours": 24,
+        "max_single_mg": 350.0,
+        "max_daily_mg_per_kg": 7.5,
+        "min_age_months": 0,
+        "pediatric_warning": "Narrow therapeutic index: monitor renal function and serum levels if used >48 hours."
+      },
+      "adult": {
+        "fixed_single_mg": 240.0,
+        "frequency_hours": 24,
+        "max_daily_mg": 480.0
+      }
+    },
+    "presets": [
+      {
+        "label": "Pediatric Vial (20 mg / 2 mL)",
+        "mg": 20.0,
+        "vol": 2.0,
+        "unit": "mL"
+      },
+      {
+        "label": "Adult Vial (80 mg / 2 mL)",
+        "mg": 80.0,
+        "vol": 2.0,
+        "unit": "mL"
+      }
+    ],
+    "monograph": {
+      "indications": [
+        "Neonatal sepsis (with Ampicillin)",
+        "Severe Gram-negative sepsis and pyelonephritis",
+        "Endocarditis and pelvic inflammatory disease"
+      ],
+      "contraindications": [
+        "Aminoglycoside hypersensitivity",
+        "Myasthenia gravis",
+        "Severe pre-existing vestibular/cochlear damage"
+      ],
+      "side_effects": [
+        "Injection site irritation",
+        "Mild transient creatinine rise"
+      ],
+      "adverse_effects": [
+        "Irreversible ototoxicity (deafness and vertigo)",
+        "Nephrotoxicity (acute tubular necrosis)",
+        "Neuromuscular blockade"
+      ]
+    }
+  },
+  {
+    "id": "doxycycline",
+    "inn_name": "Doxycycline",
+    "aliases": [
+      "Vibramycin",
+      "Doxycap"
+    ],
+    "category": "Antibacterial (Tetracycline)",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 2.0,
+        "frequency_hours": 12,
+        "max_single_mg": 100.0,
+        "max_daily_mg_per_kg": 4.0,
+        "min_age_months": 96,
+        "pediatric_warning": "CONTRAINDICATED in children under 8 years (<96 months) due to permanent tooth discoloration and enamel hypoplasia."
+      },
+      "adult": {
+        "fixed_single_mg": 100.0,
+        "frequency_hours": 12,
+        "max_daily_mg": 200.0
+      }
+    },
+    "presets": [
+      {
+        "label": "Capsule (100 mg)",
+        "mg": 100.0,
+        "vol": 1.0,
+        "unit": "capsule"
+      },
+      {
+        "label": "Tablet (100 mg)",
+        "mg": 100.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      }
+    ],
+    "monograph": {
+      "indications": [
+        "Cholera and rickettsial infections (typhus)",
+        "Pelvic inflammatory disease and chlamydia",
+        "Malaria prophylaxis and atypical pneumonia"
+      ],
+      "contraindications": [
+        "Children under 8 years",
+        "Pregnancy and breastfeeding",
+        "Tetracycline hypersensitivity"
+      ],
+      "side_effects": [
+        "Esophageal irritation/ulceration (take upright with water)",
+        "Nausea and diarrhea",
+        "Photosensitivity"
+      ],
+      "adverse_effects": [
+        "Benign intracranial hypertension",
+        "Severe hepatotoxicity (rare)",
+        "Permanent tooth staining in young children"
+      ]
+    }
+  },
+  {
+    "id": "cotrimoxazole",
+    "inn_name": "Sulfamethoxazole + Trimethoprim",
+    "aliases": [
+      "Septrin",
+      "Bactrim"
+    ],
+    "category": "Antibacterial / Antiprotozoal",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 20.0,
+        "frequency_hours": 12,
+        "max_single_mg": 800.0,
+        "max_daily_mg_per_kg": 40.0,
+        "min_age_months": 2,
+        "pediatric_warning": "Calculated on Sulfamethoxazole component (standard 4 mg/kg TMP + 20 mg/kg SMX every 12h). Contraindicated under 6 weeks."
+      },
+      "adult": {
+        "fixed_single_mg": 800.0,
+        "frequency_hours": 12,
+        "max_daily_mg": 1600.0
+      }
+    },
+    "presets": [
+      {
+        "label": "Suspension 200/40 mg per 5 mL (200 mg SMX)",
+        "mg": 200.0,
+        "vol": 5.0,
+        "unit": "mL"
+      },
+      {
+        "label": "Tablet 400/80 mg (400 mg SMX)",
+        "mg": 400.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      },
+      {
+        "label": "DS Tablet 800/160 mg (800 mg SMX)",
+        "mg": 800.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      }
+    ],
+    "monograph": {
+      "indications": [
+        "Pneumocystis jirovecii pneumonia (PCP) prophylaxis/treatment",
+        "Urinary tract infections",
+        "Shigellosis and brucellosis"
+      ],
+      "contraindications": [
+        "Sulfonamide or trimethoprim allergy",
+        "Infants under 6 weeks (kernicterus risk)",
+        "Severe hepatic or renal failure and G6PD deficiency"
+      ],
+      "side_effects": [
+        "Nausea and vomiting",
+        "Mild skin rash",
+        "Glossitis"
+      ],
+      "adverse_effects": [
+        "Stevens-Johnson syndrome / toxic epidermal necrolysis",
+        "Agranulocytosis and aplastic anemia",
+        "Hyperkalemia and acute kidney injury"
+      ]
+    }
+  },
+  {
+    "id": "artemether-lumefantrine",
+    "inn_name": "Artemether + Lumefantrine",
+    "aliases": [
+      "Coartem",
+      "Lonart",
+      "Artefan",
+      "Riamet"
+    ],
+    "category": "Antimalarial (ACT)",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 2.0,
+        "frequency_hours": 12,
+        "max_single_mg": 80.0,
+        "max_daily_mg_per_kg": 4.0,
+        "min_age_months": 1,
+        "pediatric_warning": "Calculated on Artemether component. Standard 6-dose regimen over 3 days (0h 8h 24h 36h 48h 60h). Give with fatty food/milk."
+      },
+      "adult": {
+        "fixed_single_mg": 80.0,
+        "frequency_hours": 12,
+        "max_daily_mg": 160.0
+      }
+    },
+    "presets": [
+      {
+        "label": "Standard Tablet 20/120 mg (20 mg Artemether)",
+        "mg": 20.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      },
+      {
+        "label": "Forte Tablet 80/480 mg (80 mg Artemether)",
+        "mg": 80.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      }
+    ],
+    "monograph": {
+      "indications": [
+        "Uncomplicated Plasmodium falciparum malaria",
+        "Mixed plasmodial malaria infections"
+      ],
+      "contraindications": [
+        "Severe or complicated malaria (use IV Artesunate)",
+        "Hypersensitivity to artemether/lumefantrine",
+        "Congenital QT prolongation"
+      ],
+      "side_effects": [
+        "Headache and dizziness",
+        "Anorexia and nausea",
+        "Palpitations and sleep disturbance"
+      ],
+      "adverse_effects": [
+        "QTc interval prolongation",
+        "Post-artemisinin delayed hemolysis",
+        "Severe hypersensitivity / angioedema"
+      ]
+    }
+  },
+  {
+    "id": "artesunate",
+    "inn_name": "Artesunate",
+    "aliases": [
+      "Artesun",
+      "Falcigo"
+    ],
+    "category": "Antimalarial (Severe Malaria)",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 3.0,
+        "frequency_hours": 12,
+        "max_single_mg": 120.0,
+        "max_daily_mg_per_kg": 6.0,
+        "min_age_months": 0,
+        "pediatric_warning": "Children <20 kg require 3.0 mg/kg IV/IM; patients >=20 kg require 2.4 mg/kg. Give at 0h 12h 24h then daily until oral ACT tolerated."
+      },
+      "adult": {
+        "fixed_single_mg": 120.0,
+        "frequency_hours": 12,
+        "max_daily_mg": 240.0
+      }
+    },
+    "presets": [
+      {
+        "label": "IV/IM Vial (60 mg / 6 mL)",
+        "mg": 60.0,
+        "vol": 6.0,
+        "unit": "mL"
+      },
+      {
+        "label": "IV/IM Vial (120 mg / 12 mL)",
+        "mg": 120.0,
+        "vol": 12.0,
+        "unit": "mL"
+      }
+    ],
+    "monograph": {
+      "indications": [
+        "Severe Plasmodium falciparum malaria (cerebral malaria or severe anemia or prostration)",
+        "Malaria in pregnancy (all trimesters for severe malaria)"
+      ],
+      "contraindications": [
+        "Known hypersensitivity to artemisinins"
+      ],
+      "side_effects": [
+        "Dizziness and headache",
+        "Nausea and metallic taste",
+        "Injection site pain"
+      ],
+      "adverse_effects": [
+        "Post-artemisinin delayed hemolytic anemia (check Hb at days 7 14 28)",
+        "Reticulocytopenia and neutropenia",
+        "Anaphylaxis (rare)"
+      ]
+    }
+  },
+  {
+    "id": "albendazole",
+    "inn_name": "Albendazole",
+    "aliases": [
+      "Zentel",
+      "Albenza",
+      "Wormin"
+    ],
+    "category": "Anthelmintic (Antiparasitic)",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 15.0,
+        "frequency_hours": 24,
+        "max_single_mg": 400.0,
+        "max_daily_mg_per_kg": 15.0,
+        "min_age_months": 12,
+        "pediatric_warning": "Standard deworming: 200 mg single dose for 12–23 months; 400 mg single dose for >=24 months."
+      },
+      "adult": {
+        "fixed_single_mg": 400.0,
+        "frequency_hours": 24,
+        "max_daily_mg": 800.0
+      }
+    },
+    "presets": [
+      {
+        "label": "Oral Suspension (200 mg / 5 mL)",
+        "mg": 200.0,
+        "vol": 5.0,
+        "unit": "mL"
+      },
+      {
+        "label": "Chewable Tablet (400 mg)",
+        "mg": 400.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      }
+    ],
+    "monograph": {
+      "indications": [
+        "Ascariasis and hookworm and whipworm",
+        "Enterobiasis (pinworm) and strongyloidiasis",
+        "Neurocysticercosis and hydatid disease"
+      ],
+      "contraindications": [
+        "Pregnancy (teratogenic; exclude pregnancy first)",
+        "Hypersensitivity to benzimidazoles",
+        "Infants under 12 months"
+      ],
+      "side_effects": [
+        "Mild epigastric pain and nausea",
+        "Transient headache and dizziness"
+      ],
+      "adverse_effects": [
+        "Hepatotoxicity / elevated transaminases (prolonged use)",
+        "Bone marrow suppression / pancytopenia",
+        "Neurological inflammation in neurocysticercosis"
+      ]
+    }
+  },
+  {
+    "id": "salbutamol",
+    "inn_name": "Salbutamol (Albuterol)",
+    "aliases": [
+      "Ventolin",
+      "Asthalin",
+      "ProAir"
+    ],
+    "category": "Bronchodilator (SABA)",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 0.15,
+        "frequency_hours": 6,
+        "max_single_mg": 5.0,
+        "max_daily_mg_per_kg": 0.6,
+        "min_age_months": 1,
+        "pediatric_warning": "Nebulized dose: typically 2.5 mg (<5 yrs) to 5 mg (>=5 yrs); may repeat every 20 mins for 1 hour in acute severe asthma."
+      },
+      "adult": {
+        "fixed_single_mg": 5.0,
+        "frequency_hours": 6,
+        "max_daily_mg": 20.0
+      }
+    },
+    "presets": [
+      {
+        "label": "Nebulizer Solution (5 mg / 1 mL)",
+        "mg": 5.0,
+        "vol": 1.0,
+        "unit": "mL"
+      },
+      {
+        "label": "Nebulizer Respule (2.5 mg / 2.5 mL)",
+        "mg": 2.5,
+        "vol": 2.5,
+        "unit": "mL"
+      },
+      {
+        "label": "Oral Syrup (2 mg / 5 mL)",
+        "mg": 2.0,
+        "vol": 5.0,
+        "unit": "mL"
+      }
+    ],
+    "monograph": {
+      "indications": [
+        "Acute bronchospasm in asthma and COPD",
+        "Exercise-induced bronchospasm",
+        "Adjunct in severe hyperkalemia"
+      ],
+      "contraindications": [
+        "Hypersensitivity to salbutamol",
+        "Uncontrolled tachydysrhythmias"
+      ],
+      "side_effects": [
+        "Fine hand tremor",
+        "Sinus tachycardia and palpitations",
+        "Headache and nervousness"
+      ],
+      "adverse_effects": [
+        "Hypokalemia",
+        "Paradoxical bronchospasm",
+        "Myocardial ischemia or severe arrhythmias"
+      ]
+    }
+  },
+  {
+    "id": "prednisolone",
+    "inn_name": "Prednisolone",
+    "aliases": [
+      "Prelone",
+      "Deltacortril"
+    ],
+    "category": "Corticosteroid",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 1.0,
+        "frequency_hours": 24,
+        "max_single_mg": 40.0,
+        "max_daily_mg_per_kg": 2.0,
+        "min_age_months": 1,
+        "pediatric_warning": "For acute asthma exacerbation: 1–2 mg/kg once daily (max 40 mg) for 3–5 days."
+      },
+      "adult": {
+        "fixed_single_mg": 40.0,
+        "frequency_hours": 24,
+        "max_daily_mg": 60.0
+      }
+    },
+    "presets": [
+      {
+        "label": "Oral Syrup (15 mg / 5 mL)",
+        "mg": 15.0,
+        "vol": 5.0,
+        "unit": "mL"
+      },
+      {
+        "label": "Tablet (5 mg)",
+        "mg": 5.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      },
+      {
+        "label": "Tablet (20 mg)",
+        "mg": 20.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      }
+    ],
+    "monograph": {
+      "indications": [
+        "Acute asthma and COPD exacerbations",
+        "Severe allergic reactions and croup",
+        "Autoimmune and inflammatory disorders"
+      ],
+      "contraindications": [
+        "Systemic untreated fungal infections",
+        "Live virus vaccines during immunosuppressive therapy"
+      ],
+      "side_effects": [
+        "Increased appetite and weight gain",
+        "Insomnia and mood changes",
+        "Dyspepsia and hyperglycemia"
+      ],
+      "adverse_effects": [
+        "Adrenal suppression (with prolonged use)",
+        "Peptic ulceration and GI bleeding",
+        "Osteoporosis and immunosuppression"
+      ]
+    }
+  },
+  {
+    "id": "omeprazole",
+    "inn_name": "Omeprazole",
+    "aliases": [
+      "Losec",
+      "Omez",
+      "Prilosec"
+    ],
+    "category": "Proton Pump Inhibitor (PPI)",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 1.0,
+        "frequency_hours": 24,
+        "max_single_mg": 20.0,
+        "max_daily_mg_per_kg": 2.0,
+        "min_age_months": 1,
+        "pediatric_warning": ""
+      },
+      "adult": {
+        "fixed_single_mg": 20.0,
+        "frequency_hours": 24,
+        "max_daily_mg": 40.0
+      }
+    },
+    "presets": [
+      {
+        "label": "Capsule (20 mg)",
+        "mg": 20.0,
+        "vol": 1.0,
+        "unit": "capsule"
+      },
+      {
+        "label": "IV Vial (40 mg / 10 mL)",
+        "mg": 40.0,
+        "vol": 10.0,
+        "unit": "mL"
+      }
+    ],
+    "monograph": {
+      "indications": [
+        "Gastroesophageal reflux disease (GERD)",
+        "Peptic ulcer disease and H. pylori eradication",
+        "Upper GI bleeding and NSAID ulcer prophylaxis"
+      ],
+      "contraindications": [
+        "Hypersensitivity to proton pump inhibitors",
+        "Concurrent use with rilpivirine or nelfinavir"
+      ],
+      "side_effects": [
+        "Headache and abdominal pain",
+        "Nausea and diarrhea or constipation",
+        "Flatulence"
+      ],
+      "adverse_effects": [
+        "Clostridioides difficile diarrhea",
+        "Hypomagnesemia and vitamin B12 deficiency (long-term)",
+        "Acute interstitial nephritis"
+      ]
+    }
+  },
+  {
+    "id": "ondansetron",
+    "inn_name": "Ondansetron",
+    "aliases": [
+      "Zofran",
+      "Emeset"
+    ],
+    "category": "Antiemetic (5-HT3 Antagonist)",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 0.15,
+        "frequency_hours": 8,
+        "max_single_mg": 4.0,
+        "max_daily_mg_per_kg": 0.45,
+        "min_age_months": 6,
+        "pediatric_warning": ""
+      },
+      "adult": {
+        "fixed_single_mg": 8.0,
+        "frequency_hours": 8,
+        "max_daily_mg": 24.0
+      }
+    },
+    "presets": [
+      {
+        "label": "Oral Syrup (4 mg / 5 mL)",
+        "mg": 4.0,
+        "vol": 5.0,
+        "unit": "mL"
+      },
+      {
+        "label": "Tablet (4 mg)",
+        "mg": 4.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      },
+      {
+        "label": "IV/IM Injection (4 mg / 2 mL)",
+        "mg": 4.0,
+        "vol": 2.0,
+        "unit": "mL"
+      }
+    ],
+    "monograph": {
+      "indications": [
+        "Acute gastroenteritis vomiting (pediatric)",
+        "Post-operative nausea and vomiting",
+        "Chemotherapy-induced nausea and vomiting"
+      ],
+      "contraindications": [
+        "Congenital long QT syndrome",
+        "Concurrent use with apomorphine",
+        "Hypersensitivity to ondansetron"
+      ],
+      "side_effects": [
+        "Headache",
+        "Constipation or diarrhea",
+        "Flushing and fatigue"
+      ],
+      "adverse_effects": [
+        "QT interval prolongation and Torsades de Pointes",
+        "Serotonin syndrome",
+        "Severe hypersensitivity reactions"
+      ]
+    }
+  },
+  {
+    "id": "adrenaline",
+    "inn_name": "Adrenaline (Epinephrine)",
+    "aliases": [
+      "EpiPen",
+      "Adrenalin"
+    ],
+    "category": "Emergency Sympathomimetic",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 0.01,
+        "frequency_hours": 1,
+        "max_single_mg": 0.5,
+        "max_daily_mg_per_kg": 0.05,
+        "min_age_months": 0,
+        "pediatric_warning": "ANAPHYLAXIS IM DOSE: 0.01 mg/kg (0.01 mL/kg of 1:1000) IM into anterolateral thigh; repeat every 5–15 mins if needed."
+      },
+      "adult": {
+        "fixed_single_mg": 0.5,
+        "frequency_hours": 1,
+        "max_daily_mg": 1.5
+      }
+    },
+    "presets": [],
+    "monograph": {
+      "indications": [
+        "Anaphylaxis and anaphylactic shock (IM 1:1000)",
+        "Cardiac arrest / ACLS resuscitation (IV 1:10000)",
+        "Severe croup (nebulized)"
+      ],
+      "contraindications": [
+        "No absolute contraindications in life-threatening anaphylaxis or cardiac arrest"
+      ],
+      "side_effects": [
+        "Palpitations and tachycardia",
+        "Anxiety and tremor",
+        "Headache and pallor"
+      ],
+      "adverse_effects": [
+        "Hypertensive crisis and cerebral hemorrhage",
+        "Ventricular fibrillation or severe arrhythmias",
+        "Tissue necrosis if extravasated"
+      ]
+    }
+  },
+  {
+    "id": "magnesium-sulfate",
+    "inn_name": "Magnesium Sulfate",
+    "aliases": [
+      "MgSO4",
+      "Epsom Salt Injection"
+    ],
+    "category": "Anticonvulsant / Obstetric (Eclampsia)",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 50.0,
+        "frequency_hours": 4,
+        "max_single_mg": 4000.0,
+        "max_daily_mg_per_kg": 200.0,
+        "min_age_months": 1,
+        "pediatric_warning": "CRITICAL ALERT: Pritchard regimen for eclampsia/severe pre-eclampsia is 4g IV over 5-15 mins + 10g deep IM (5g each buttock) followed by 5g IM every 4 hours. Monitor patellar reflexes and respiratory rate (>=16/min) and urine output (>=30 mL/hr); keep Calcium Gluconate 1g IV ready as antidote."
+      },
+      "adult": {
+        "fixed_single_mg": 4000.0,
+        "frequency_hours": 4,
+        "max_daily_mg": 24000.0
+      }
+    },
+    "presets": [
+      {
+        "label": "50% Injection Vial (5000 mg / 10 mL)",
+        "mg": 5000.0,
+        "vol": 10.0,
+        "unit": "mL"
+      },
+      {
+        "label": "20% Injection Vial (2000 mg / 10 mL)",
+        "mg": 2000.0,
+        "vol": 10.0,
+        "unit": "mL"
+      }
+    ],
+    "monograph": {
+      "indications": [
+        "Prevention and treatment of seizures in severe pre-eclampsia and eclampsia",
+        "Torsades de Pointes (cardiac arrhythmia)",
+        "Severe acute asthma refractory to bronchodilators"
+      ],
+      "contraindications": [
+        "Heart block or severe myocardial damage",
+        "Severe renal failure / anuria (unless closely monitored)",
+        "Myasthenia gravis"
+      ],
+      "side_effects": [
+        "Warm flushing and sweating",
+        "Nausea and vomiting and thirst",
+        "Pain and irritation at IM injection site"
+      ],
+      "adverse_effects": [
+        "Respiratory depression and respiratory arrest",
+        "Loss of deep tendon reflexes and flaccid paralysis",
+        "Severe hypotension and bradycardia and cardiac arrest"
+      ]
+    }
+  },
+  {
+    "id": "oxytocin",
+    "inn_name": "Oxytocin",
+    "aliases": [
+      "Pitocin",
+      "Syntocinon"
+    ],
+    "category": "Uterotonic (Obstetric)",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 0.1,
+        "frequency_hours": 1,
+        "max_single_mg": 10.0,
+        "max_daily_mg_per_kg": 20.0,
+        "min_age_months": 144,
+        "pediatric_warning": "HIGH-ALERT OBSTETRIC DRUG: For PPH prevention give 10 IU IM immediately after delivery; for PPH treatment give 10 IU IM/IV + 20-40 IU in 1L IV fluids. For labor induction/augmentation use dilute IV infusion via infusion pump only."
+      },
+      "adult": {
+        "fixed_single_mg": 10.0,
+        "frequency_hours": 1,
+        "max_daily_mg": 40.0
+      }
+    },
+    "presets": [
+      {
+        "label": "Injection Ampoule (10 IU / 1 mL)",
+        "mg": 10.0,
+        "vol": 1.0,
+        "unit": "mL"
+      },
+      {
+        "label": "Injection Ampoule (5 IU / 1 mL)",
+        "mg": 5.0,
+        "vol": 1.0,
+        "unit": "mL"
+      }
+    ],
+    "monograph": {
+      "indications": [
+        "Prevention and treatment of postpartum hemorrhage (PPH)",
+        "Induction and augmentation of labor",
+        "Management of incomplete or inevitable miscarriage"
+      ],
+      "contraindications": [
+        "Cephalopelvic disproportion or malpresentation (transverse lie)",
+        "Fetal distress where delivery is not imminent",
+        "Previous classical uterine incision or hypertonic uterine contractions"
+      ],
+      "side_effects": [
+        "Nausea and vomiting",
+        "Sinus tachycardia or reflex hypotension (rapid IV bolus)",
+        "Painful uterine cramping"
+      ],
+      "adverse_effects": [
+        "Uterine hyperstimulation / tetanic contractions causing fetal hypoxia",
+        "Uterine rupture",
+        "Water intoxication and severe hyponatremia (high-dose IV in hypotonic fluids)"
+      ]
+    }
+  },
+  {
+    "id": "misoprostol",
+    "inn_name": "Misoprostol",
+    "aliases": [
+      "Cytotec",
+      "Misoclear"
+    ],
+    "category": "Prostaglandin E1 Analogue (Obstetric / GI)",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 0.01,
+        "frequency_hours": 6,
+        "max_single_mg": 0.8,
+        "max_daily_mg_per_kg": 1.6,
+        "min_age_months": 144,
+        "pediatric_warning": "OBSTETRIC DOSING VARIES BY INDICATION: PPH prevention is 600 mcg oral; PPH treatment is 800 mcg sublingual; incomplete abortion is 600 mcg oral or 400 mcg sublingual."
+      },
+      "adult": {
+        "fixed_single_mg": 0.6,
+        "frequency_hours": 6,
+        "max_daily_mg": 1.6
+      }
+    },
+    "presets": [
+      {
+        "label": "Tablet (200 mcg)",
+        "mg": 0.2,
+        "vol": 1.0,
+        "unit": "tablet"
+      }
+    ],
+    "monograph": {
+      "indications": [
+        "Prevention and treatment of postpartum hemorrhage (when oxytocin unavailable)",
+        "Incomplete abortion and missed miscarriage",
+        "Cervical ripening / induction of labor (25-50 mcg low-dose protocol)"
+      ],
+      "contraindications": [
+        "Confirmed or suspected ectopic pregnancy",
+        "Allergy to prostaglandins",
+        "Previous cesarean scar (for induction of labor at term)"
+      ],
+      "side_effects": [
+        "Shivering and transient pyrexia (fever)",
+        "Diarrhea and abdominal cramping",
+        "Nausea and vomiting"
+      ],
+      "adverse_effects": [
+        "Uterine rupture (especially with scarred uterus or high induction doses)",
+        "Severe hyperstimulation and fetal distress",
+        "Amniotic fluid embolism (rare)"
+      ]
+    }
+  },
+  {
+    "id": "diazepam",
+    "inn_name": "Diazepam",
+    "aliases": [
+      "Valium",
+      "Stesolid"
+    ],
+    "category": "Benzodiazepine (Anticonvulsant / Sedative)",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 0.3,
+        "frequency_hours": 4,
+        "max_single_mg": 10.0,
+        "max_daily_mg_per_kg": 1.2,
+        "min_age_months": 1,
+        "pediatric_warning": "STATUS EPILEPTICUS: 0.2-0.3 mg/kg slow IV (max 10 mg) or 0.5 mg/kg rectal solution; may repeat once after 10 minutes. Avoid rapid IV push due to apnea risk."
+      },
+      "adult": {
+        "fixed_single_mg": 10.0,
+        "frequency_hours": 6,
+        "max_daily_mg": 40.0
+      }
+    },
+    "presets": [
+      {
+        "label": "IV/Rectal Injection (10 mg / 2 mL)",
+        "mg": 10.0,
+        "vol": 2.0,
+        "unit": "mL"
+      },
+      {
+        "label": "Tablet (5 mg)",
+        "mg": 5.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      },
+      {
+        "label": "Tablet (10 mg)",
+        "mg": 10.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      }
+    ],
+    "monograph": {
+      "indications": [
+        "Status epilepticus and acute febrile convulsions",
+        "Severe acute anxiety and muscle spasm",
+        "Alcohol withdrawal syndrome"
+      ],
+      "contraindications": [
+        "Acute respiratory depression or severe COPD",
+        "Myasthenia gravis and sleep apnea syndrome",
+        "Severe hepatic insufficiency"
+      ],
+      "side_effects": [
+        "Drowsiness and sedation and ataxia",
+        "Muscle weakness",
+        "Pain and thrombophlebitis at IV site"
+      ],
+      "adverse_effects": [
+        "Respiratory arrest and apnea (especially rapid IV injection)",
+        "Severe hypotension and bradycardia",
+        "Physical dependence and withdrawal seizures"
+      ]
+    }
+  },
+  {
+    "id": "phenobarbital",
+    "inn_name": "Phenobarbital",
+    "aliases": [
+      "Luminal",
+      "Gardenal"
+    ],
+    "category": "Barbiturate (Anticonvulsant)",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 20.0,
+        "frequency_hours": 12,
+        "max_single_mg": 1000.0,
+        "max_daily_mg_per_kg": 40.0,
+        "min_age_months": 0,
+        "pediatric_warning": "NEONATAL SEIZURES / STATUS EPILEPTICUS: Loading dose 20 mg/kg slow IV (max rate 1 mg/kg/min) followed by maintenance 3-5 mg/kg/day."
+      },
+      "adult": {
+        "fixed_single_mg": 100.0,
+        "frequency_hours": 12,
+        "max_daily_mg": 400.0
+      }
+    },
+    "presets": [
+      {
+        "label": "IV/IM Injection (200 mg / 1 mL)",
+        "mg": 200.0,
+        "vol": 1.0,
+        "unit": "mL"
+      },
+      {
+        "label": "Tablet (30 mg)",
+        "mg": 30.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      },
+      {
+        "label": "Tablet (60 mg)",
+        "mg": 60.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      }
+    ],
+    "monograph": {
+      "indications": [
+        "Neonatal seizures (first-line)",
+        "Status epilepticus (second-line after benzodiazepines)",
+        "Generalized tonic-clonic and focal epilepsy"
+      ],
+      "contraindications": [
+        "Acute intermittent porphyria",
+        "Severe respiratory depression",
+        "Severe hepatic or renal impairment"
+      ],
+      "side_effects": [
+        "Marked sedation and lethargy",
+        "Cognitive impairment and paradoxical hyperactivity in children",
+        "Nystagmus and ataxia"
+      ],
+      "adverse_effects": [
+        "Severe respiratory depression and coma",
+        "Hypotension and circulatory collapse",
+        "Stevens-Johnson syndrome / toxic epidermal necrolysis"
+      ]
+    }
+  },
+  {
+    "id": "phenytoin",
+    "inn_name": "Phenytoin Sodium",
+    "aliases": [
+      "Epanutin",
+      "Dilantin"
+    ],
+    "category": "Anticonvulsant (Hydantoin)",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 20.0,
+        "frequency_hours": 12,
+        "max_single_mg": 1000.0,
+        "max_daily_mg_per_kg": 30.0,
+        "min_age_months": 1,
+        "pediatric_warning": "STATUS EPILEPTICUS LOADING: 15-20 mg/kg slow IV in Normal Saline ONLY (precipitates in Dextrose) at max rate 25-50 mg/min with ECG/BP monitoring."
+      },
+      "adult": {
+        "fixed_single_mg": 100.0,
+        "frequency_hours": 8,
+        "max_daily_mg": 600.0
+      }
+    },
+    "presets": [
+      {
+        "label": "IV Injection (250 mg / 5 mL)",
+        "mg": 250.0,
+        "vol": 5.0,
+        "unit": "mL"
+      },
+      {
+        "label": "Capsule/Tablet (100 mg)",
+        "mg": 100.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      },
+      {
+        "label": "Oral Suspension (30 mg / 5 mL)",
+        "mg": 30.0,
+        "vol": 5.0,
+        "unit": "mL"
+      }
+    ],
+    "monograph": {
+      "indications": [
+        "Status epilepticus (second-line maintenance/loading)",
+        "Generalized tonic-clonic and focal seizures",
+        "Trigeminal neuralgia"
+      ],
+      "contraindications": [
+        "Sinus bradycardia or sinoatrial block or 2nd/3rd-degree AV block",
+        "Adams-Stokes syndrome",
+        "Hypersensitivity to hydantoins"
+      ],
+      "side_effects": [
+        "Gingival hyperplasia (gum overgrowth) and hirsutism",
+        "Nystagmus and ataxia and slurred speech",
+        "Nausea and drowsiness"
+      ],
+      "adverse_effects": [
+        "Purple glove syndrome / severe tissue necrosis on IV extravasation",
+        "Arrhythmias and severe hypotension (rapid IV infusion)",
+        "Stevens-Johnson syndrome and agranulocytosis"
+      ]
+    }
+  },
+  {
+    "id": "nifedipine",
+    "inn_name": "Nifedipine",
+    "aliases": [
+      "Adalat",
+      "Nifecard",
+      "Calcigard"
+    ],
+    "category": "Calcium Channel Blocker (Antihypertensive / Tocolytic)",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 0.25,
+        "frequency_hours": 6,
+        "max_single_mg": 10.0,
+        "max_daily_mg_per_kg": 1.0,
+        "min_age_months": 12,
+        "pediatric_warning": "USE EXTENDED-RELEASE (SR/Retard) TABLETS ONLY FOR HYPERTENSION: Avoid immediate-release sublingual capsules due to precipitous hypotension and stroke/MI risk."
+      },
+      "adult": {
+        "fixed_single_mg": 20.0,
+        "frequency_hours": 12,
+        "max_daily_mg": 60.0
+      }
+    },
+    "presets": [
+      {
+        "label": "Retard / SR Tablet (20 mg)",
+        "mg": 20.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      },
+      {
+        "label": "Retard / SR Tablet (30 mg)",
+        "mg": 30.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      },
+      {
+        "label": "Immediate-Release Tablet (10 mg)",
+        "mg": 10.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      }
+    ],
+    "monograph": {
+      "indications": [
+        "Essential hypertension and pregnancy-induced hypertension",
+        "Acute severe hypertension in pregnancy (10-20 mg oral repeat in 30 mins)",
+        "Chronic stable angina and preterm labor tocolysis"
+      ],
+      "contraindications": [
+        "Cardiogenic shock",
+        "Severe aortic stenosis",
+        "Unstable angina or within 1 month of myocardial infarction"
+      ],
+      "side_effects": [
+        "Flushing and headache and dizziness",
+        "Peripheral ankle edema",
+        "Reflex tachycardia and palpitations"
+      ],
+      "adverse_effects": [
+        "Severe symptomatic hypotension",
+        "Myocardial ischemia (especially with immediate-release sublingual use)",
+        "Paralytic ileus"
+      ]
+    }
+  },
+  {
+    "id": "hydralazine",
+    "inn_name": "Hydralazine Hydrochloride",
+    "aliases": [
+      "Apresoline"
+    ],
+    "category": "Direct Vasodilator (Antihypertensive)",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 0.2,
+        "frequency_hours": 6,
+        "max_single_mg": 20.0,
+        "max_daily_mg_per_kg": 2.0,
+        "min_age_months": 1,
+        "pediatric_warning": "SEVERE HYPERTENSION IN PREGNANCY / ECLAMPSIA: 5 mg slow IV over 3-5 mins; repeat 5 mg every 20-30 mins until BP controlled (max 20 mg)."
+      },
+      "adult": {
+        "fixed_single_mg": 25.0,
+        "frequency_hours": 8,
+        "max_daily_mg": 200.0
+      }
+    },
+    "presets": [
+      {
+        "label": "IV Injection Powder (20 mg / 2 mL)",
+        "mg": 20.0,
+        "vol": 2.0,
+        "unit": "mL"
+      },
+      {
+        "label": "Tablet (25 mg)",
+        "mg": 25.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      },
+      {
+        "label": "Tablet (50 mg)",
+        "mg": 50.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      }
+    ],
+    "monograph": {
+      "indications": [
+        "Hypertensive emergencies (especially severe pre-eclampsia/eclampsia)",
+        "Moderate-to-severe hypertension (adjunct therapy)",
+        "Chronic heart failure (with isosorbide dinitrate)"
+      ],
+      "contraindications": [
+        "Idiopathic systemic lupus erythematosus (SLE)",
+        "Severe tachycardia or dissecting aortic aneurysm",
+        "Mitral valve rheumatic heart disease"
+      ],
+      "side_effects": [
+        "Reflex tachycardia and palpitations",
+        "Flushing and throbbing headache",
+        "Nausea and nasal congestion"
+      ],
+      "adverse_effects": [
+        "Precipitous hypotension and placental hypoperfusion",
+        "Drug-induced lupus-like syndrome (prolonged high-dose oral therapy)",
+        "Angina pectoris or myocardial ischemia"
+      ]
+    }
+  },
+  {
+    "id": "methyldopa",
+    "inn_name": "Methyldopa",
+    "aliases": [
+      "Aldomet",
+      "Dopegyt"
+    ],
+    "category": "Centrally Acting Antihypertensive",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 5.0,
+        "frequency_hours": 8,
+        "max_single_mg": 500.0,
+        "max_daily_mg_per_kg": 65.0,
+        "min_age_months": 12,
+        "pediatric_warning": "First-line oral maintenance antihypertensive in pregnancy."
+      },
+      "adult": {
+        "fixed_single_mg": 250.0,
+        "frequency_hours": 8,
+        "max_daily_mg": 3000.0
+      }
+    },
+    "presets": [
+      {
+        "label": "Tablet (250 mg)",
+        "mg": 250.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      },
+      {
+        "label": "Tablet (500 mg)",
+        "mg": 500.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      }
+    ],
+    "monograph": {
+      "indications": [
+        "Hypertension in pregnancy (chronic and gestational hypertension)",
+        "Essential hypertension"
+      ],
+      "contraindications": [
+        "Active liver disease (acute hepatitis or active cirrhosis)",
+        "Depression",
+        "Pheochromocytoma"
+      ],
+      "side_effects": [
+        "Sedation and drowsiness and fatigue (common initially)",
+        "Dry mouth and nasal stuffiness",
+        "Postural hypotension and headache"
+      ],
+      "adverse_effects": [
+        "Autoimmune hemolytic anemia (positive Coombs test)",
+        "Drug-induced hepatitis and hepatic necrosis",
+        "Severe depression or parkinsonism"
+      ]
+    }
+  },
+  {
+    "id": "amlodipine",
+    "inn_name": "Amlodipine Besylate",
+    "aliases": [
+      "Norvasc",
+      "Amlodac",
+      "Stamlo"
+    ],
+    "category": "Calcium Channel Blocker (Antihypertensive)",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 0.1,
+        "frequency_hours": 24,
+        "max_single_mg": 5.0,
+        "max_daily_mg_per_kg": 0.3,
+        "min_age_months": 72,
+        "pediatric_warning": ""
+      },
+      "adult": {
+        "fixed_single_mg": 5.0,
+        "frequency_hours": 24,
+        "max_daily_mg": 10.0
+      }
+    },
+    "presets": [
+      {
+        "label": "Tablet (5 mg)",
+        "mg": 5.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      },
+      {
+        "label": "Tablet (10 mg)",
+        "mg": 10.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      }
+    ],
+    "monograph": {
+      "indications": [
+        "Essential hypertension (first-line)",
+        "Chronic stable angina and Prinzmetal variant angina"
+      ],
+      "contraindications": [
+        "Cardiogenic shock",
+        "Severe aortic stenosis",
+        "Unstable angina"
+      ],
+      "side_effects": [
+        "Peripheral ankle edema (dose-dependent)",
+        "Flushing and headache and dizziness",
+        "Fatigue and palpitations"
+      ],
+      "adverse_effects": [
+        "Severe hypotension",
+        "Worsening angina or myocardial infarction upon initiation in severe obstructive CAD"
+      ]
+    }
+  },
+  {
+    "id": "enalapril",
+    "inn_name": "Enalapril Maleate",
+    "aliases": [
+      "Renitec",
+      "Vasotec",
+      "Enam"
+    ],
+    "category": "ACE Inhibitor (Antihypertensive / Heart Failure)",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 0.1,
+        "frequency_hours": 12,
+        "max_single_mg": 10.0,
+        "max_daily_mg_per_kg": 0.5,
+        "min_age_months": 1,
+        "pediatric_warning": "CONTRAINDICATED IN PREGNANCY (causes fetal renal dysplasia and oligohydramnios and skull hypoplasia)."
+      },
+      "adult": {
+        "fixed_single_mg": 10.0,
+        "frequency_hours": 12,
+        "max_daily_mg": 40.0
+      }
+    },
+    "presets": [
+      {
+        "label": "Tablet (5 mg)",
+        "mg": 5.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      },
+      {
+        "label": "Tablet (10 mg)",
+        "mg": 10.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      },
+      {
+        "label": "Tablet (20 mg)",
+        "mg": 20.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      }
+    ],
+    "monograph": {
+      "indications": [
+        "Essential hypertension",
+        "Chronic heart failure with reduced ejection fraction",
+        "Diabetic nephropathy"
+      ],
+      "contraindications": [
+        "Pregnancy (all trimesters - teratogenic)",
+        "History of ACE-inhibitor-induced angioedema",
+        "Bilateral renal artery stenosis"
+      ],
+      "side_effects": [
+        "Persistent dry hacking cough",
+        "Dizziness and first-dose hypotension",
+        "Fatigue and headache"
+      ],
+      "adverse_effects": [
+        "Life-threatening angioedema (tongue/laryngeal swelling)",
+        "Hyperkalemia",
+        "Acute kidney injury (especially in volume-depleted patients)"
+      ]
+    }
+  },
+  {
+    "id": "furosemide",
+    "inn_name": "Furosemide (Frusemide)",
+    "aliases": [
+      "Lasix",
+      "Frusix"
+    ],
+    "category": "Loop Diuretic",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 1.0,
+        "frequency_hours": 12,
+        "max_single_mg": 40.0,
+        "max_daily_mg_per_kg": 6.0,
+        "min_age_months": 0,
+        "pediatric_warning": ""
+      },
+      "adult": {
+        "fixed_single_mg": 40.0,
+        "frequency_hours": 12,
+        "max_daily_mg": 600.0
+      }
+    },
+    "presets": [
+      {
+        "label": "Tablet (40 mg)",
+        "mg": 40.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      },
+      {
+        "label": "IV/IM Injection (20 mg / 2 mL)",
+        "mg": 20.0,
+        "vol": 2.0,
+        "unit": "mL"
+      },
+      {
+        "label": "Oral Solution (20 mg / 5 mL)",
+        "mg": 20.0,
+        "vol": 5.0,
+        "unit": "mL"
+      }
+    ],
+    "monograph": {
+      "indications": [
+        "Acute pulmonary edema and congestive heart failure",
+        "Fluid overload in renal disease or cirrhosis",
+        "Hypertensive emergencies with fluid retention"
+      ],
+      "contraindications": [
+        "Anuria unresponsive to furosemide",
+        "Severe hypokalemia or hyponatremia",
+        "Hypovolemia / dehydration and hepatic coma"
+      ],
+      "side_effects": [
+        "Polyuria and dehydration",
+        "Dizziness and postural hypotension",
+        "Hyperuricemia (gout flare)"
+      ],
+      "adverse_effects": [
+        "Severe electrolyte depletion (hypokalemia and hyponatremia and hypomagnesemia)",
+        "Ototoxicity and deafness (rapid high-dose IV injection)",
+        "Acute kidney injury and cardiac arrhythmias"
+      ]
+    }
+  },
+  {
+    "id": "atenolol",
+    "inn_name": "Atenolol",
+    "aliases": [
+      "Tenormin",
+      "Ateno"
+    ],
+    "category": "Beta-1 Selective Blocker",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 0.5,
+        "frequency_hours": 24,
+        "max_single_mg": 25.0,
+        "max_daily_mg_per_kg": 2.0,
+        "min_age_months": 12,
+        "pediatric_warning": "Avoid in pregnancy if alternatives exist (associated with intrauterine growth restriction)."
+      },
+      "adult": {
+        "fixed_single_mg": 50.0,
+        "frequency_hours": 24,
+        "max_daily_mg": 100.0
+      }
+    },
+    "presets": [
+      {
+        "label": "Tablet (25 mg)",
+        "mg": 25.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      },
+      {
+        "label": "Tablet (50 mg)",
+        "mg": 50.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      },
+      {
+        "label": "Tablet (100 mg)",
+        "mg": 100.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      }
+    ],
+    "monograph": {
+      "indications": [
+        "Hypertension and angina pectoris",
+        "Supraventricular arrhythmias and rate control in atrial fibrillation",
+        "Post-myocardial infarction secondary prevention"
+      ],
+      "contraindications": [
+        "Sinus bradycardia (<45-50 bpm) or 2nd/3rd-degree heart block",
+        "Cardiogenic shock or decompensated heart failure",
+        "Severe bronchial asthma"
+      ],
+      "side_effects": [
+        "Fatigue and cold extremities",
+        "Bradycardia and dizziness",
+        "Sleep disturbances"
+      ],
+      "adverse_effects": [
+        "Severe bradycardia and complete heart block",
+        "Acute bronchospasm in asthmatic patients",
+        "Masking of hypoglycemia symptoms in diabetics"
+      ]
+    }
+  },
+  {
+    "id": "hydrocortisone",
+    "inn_name": "Hydrocortisone Sodium Succinate",
+    "aliases": [
+      "Solu-Cortef",
+      "Cortef"
+    ],
+    "category": "Corticosteroid (Emergency / Anti-inflammatory)",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 4.0,
+        "frequency_hours": 6,
+        "max_single_mg": 100.0,
+        "max_daily_mg_per_kg": 16.0,
+        "min_age_months": 0,
+        "pediatric_warning": "ACUTE SEVERE ASTHMA / ANAPHYLAXIS / ADRENAL CRISIS: 4 mg/kg IV (max 100 mg) every 6 hours."
+      },
+      "adult": {
+        "fixed_single_mg": 100.0,
+        "frequency_hours": 6,
+        "max_daily_mg": 400.0
+      }
+    },
+    "presets": [
+      {
+        "label": "IV/IM Vial (100 mg / 2 mL)",
+        "mg": 100.0,
+        "vol": 2.0,
+        "unit": "mL"
+      },
+      {
+        "label": "Tablet (10 mg)",
+        "mg": 10.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      },
+      {
+        "label": "Tablet (20 mg)",
+        "mg": 20.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      }
+    ],
+    "monograph": {
+      "indications": [
+        "Acute severe asthma and anaphylaxis (adjunct)",
+        "Acute adrenal insufficiency (Addisonian crisis) and septic shock",
+        "Severe inflammatory and allergic conditions"
+      ],
+      "contraindications": [
+        "Systemic untreated fungal infections",
+        "Administration of live vaccines during high-dose therapy"
+      ],
+      "side_effects": [
+        "Hyperglycemia and fluid/sodium retention",
+        "Insomnia and restlessness and dyspepsia",
+        "Delayed wound healing"
+      ],
+      "adverse_effects": [
+        "HPA-axis adrenal suppression",
+        "Peptic ulceration and GI bleeding",
+        "Hypokalemia and opportunistic infections"
+      ]
+    }
+  },
+  {
+    "id": "dexamethasone",
+    "inn_name": "Dexamethasone",
+    "aliases": [
+      "Decadron",
+      "Dexona"
+    ],
+    "category": "Potent Corticosteroid",
+    "dosing": {
+      "pediatric": {
+        "mg_per_kg_per_dose": 0.15,
+        "frequency_hours": 24,
+        "max_single_mg": 10.0,
+        "max_daily_mg_per_kg": 0.6,
+        "min_age_months": 1,
+        "pediatric_warning": "CROUP (LARYNGOTRACHEOBRONCHITIS): 0.15-0.6 mg/kg single oral/IM/IV dose (max 10 mg). Fetal lung maturation: 6 mg IM every 12h for 4 doses."
+      },
+      "adult": {
+        "fixed_single_mg": 6.0,
+        "frequency_hours": 24,
+        "max_daily_mg": 24.0
+      }
+    },
+    "presets": [
+      {
+        "label": "IV/IM Injection (4 mg / 1 mL)",
+        "mg": 4.0,
+        "vol": 1.0,
+        "unit": "mL"
+      },
+      {
+        "label": "Tablet (0.5 mg)",
+        "mg": 0.5,
+        "vol": 1.0,
+        "unit": "tablet"
+      },
+      {
+        "label": "Tablet (4 mg)",
+        "mg": 4.0,
+        "vol": 1.0,
+        "unit": "tablet"
+      }
+    ],
+    "monograph": {
+      "indications": [
+        "Pediatric croup and severe airway edema",
+        "Cerebral edema (brain tumors/meningitis adjunct)",
+        "Fetal lung maturation in preterm labor and severe COVID-19 hypoxia"
+      ],
+      "contraindications": [
+        "Systemic fungal infections",
+        "Cerebral malaria (contraindicated - worsens outcomes)",
+        "Hypersensitivity to corticosteroids"
+      ],
+      "side_effects": [
+        "Hyperglycemia and increased appetite",
+        "Insomnia and mood elevation",
+        "Epigastric discomfort"
+      ],
+      "adverse_effects": [
+        "Adrenal insufficiency upon abrupt withdrawal",
+        "GI hemorrhage or perforation",
+        "Severe immunosuppression and avascular necrosis"
+      ]
+    }
+  }
+]
