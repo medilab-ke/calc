@@ -4,7 +4,7 @@ const STATIC_ASSETS = [
   "/calc/index.html",
   "/calc/app.js",
   "/calc/manifest.json",
-  "/calc/drugs.json"
+  "/calc/drugs.json"s
 ];
 
 self.addEventListener("install", event => {
