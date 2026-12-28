@@ -10,8 +10,7 @@ const stockMg = document.getElementById("stockMg");
 const stockVol = document.getElementById("stockVol");
 const stockUnit = document.getElementById("stockUnit");
 const outputSection = document.getElementById("outputSection");
-
-fetch("drugs.json?v=" + Date.now())
+fetch("./drugs.json")
   .then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
   .then(data => {
     DRUG_DATABASE = data;

@@ -1,4 +1,4 @@
-const CACHE_NAME = "drugcalc-v4";
+const CACHE_NAME = "drugcalc-v5";
 const STATIC_ASSETS = [
   "/calc/",
   "/calc/index.html",
