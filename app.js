@@ -15,7 +15,7 @@ fetch("./drugs.json")
   .then(data => {
     DRUG_DATABASE = data;
     drugSearch.disabled = false;
-    drugSearch.placeholder = "Search drugs (e.g. Paracetamol, Coartem, Amoxicillin)...";
+    drugSearch.placeholder = "Search drug, brand, or condition (e.g. Ranferon, Malaria, Anemia)...";
   })
   .catch(err => { drugSearch.placeholder = "Error loading drugs.json: " + err.message; });
 
@@ -23,18 +23,32 @@ drugSearch.addEventListener("input", () => {
   const q = drugSearch.value.trim().toLowerCase();
   autocompleteList.innerHTML = "";
   if (!q) { autocompleteList.style.display = "none"; return; }
+
   const matches = DRUG_DATABASE.filter(d =>
     d.inn_name.toLowerCase().includes(q) ||
     d.aliases.some(a => a.toLowerCase().includes(q)) ||
-    d.category.toLowerCase().includes(q)
+    d.category.toLowerCase().includes(q) ||
+    (d.monograph && d.monograph.indications && d.monograph.indications.some(ind => ind.toLowerCase().includes(q)))
   );
+
   if (!matches.length) {
-    autocompleteList.innerHTML = `<div class="autocomplete-item"><small>No matching drug found.</small></div>`;
+    autocompleteList.innerHTML = `
+      <div class="autocomplete-item" style="cursor:default;">
+        <strong>Not finding what you're looking for?</strong><br>
+        <small style="color:var(--muted);">No drug, brand, or clinical indication matched "<em>${q}</em>". Try searching by generic INN name (e.g., <em>Paracetamol</em>), brand name (e.g., <em>Ranferon</em>), or disease/indication (e.g., <em>anemia</em>, <em>malaria</em>, <em>sepsis</em>).</small>
+      </div>`;
   } else {
     matches.forEach(d => {
+      const matchedIndication = d.monograph && d.monograph.indications
+        ? d.monograph.indications.find(ind => ind.toLowerCase().includes(q))
+        : null;
+      const indicationBadge = matchedIndication
+        ? `<br><small style="color:#0f4c81;"><strong>Indication match:</strong> ${matchedIndication}</small>`
+        : "";
+
       const div = document.createElement("div");
       div.className = "autocomplete-item";
-      div.innerHTML = `<strong>${d.inn_name}</strong> <small>Brands: ${d.aliases.join(", ")} • ${d.category}</small>`;
+      div.innerHTML = `<strong>${d.inn_name}</strong> <small>Brands: ${d.aliases.join(", ")} ? ${d.category}</small>${indicationBadge}`;
       div.addEventListener("click", () => selectDrug(d));
       autocompleteList.appendChild(div);
     });
@@ -170,38 +184,39 @@ if ("serviceWorker" in navigator) {
   });
 }
 let deferredInstallPrompt = null;
-const installBtn = document.getElementById("installAppBtn");
 
-// Show button automatically when Android/Chrome/Edge detects installable PWA
 window.addEventListener("beforeinstallprompt", (e) => {
   e.preventDefault();
   deferredInstallPrompt = e;
-  if (installBtn) installBtn.style.display = "inline-flex";
 });
 
-// Handle button click
-if (installBtn) {
-  installBtn.addEventListener("click", async () => {
-    if (deferredInstallPrompt) {
-      deferredInstallPrompt.prompt();
-      const { outcome } = await deferredInstallPrompt.userChoice;
-      if (outcome === "accepted") {
-        installBtn.style.display = "none";
-      }
-      deferredInstallPrompt = null;
-    } else {
-      alert("To install on iPhone/iPad: Tap the Safari 'Share' icon at the bottom and select 'Add to Home Screen'.");
-    }
-  });
-}
+document.addEventListener("click", async (e) => {
+  const btn = e.target.closest("#installAppBtn, .install-btn");
+  if (!btn) return;
 
-// Hide button once installed
+  if (deferredInstallPrompt) {
+    deferredInstallPrompt.prompt();
+    const { outcome } = await deferredInstallPrompt.userChoice;
+    if (outcome === "accepted") btn.style.display = "none";
+    deferredInstallPrompt = null;
+  } else {
+    alert(
+      "To install DrugCalc on Windows / Mobile:\n\n" +
+      "• Windows (Chrome / Edge): Click the Install icon (⊕) on the right side of the browser address bar, or click Menu (⋮) → Save and share → Install page as app.\n" +
+      "• Android: Tap Menu (⋮) → Install app.\n" +
+      "• iPhone: Tap Share → Add to Home Screen."
+    );
+  }
+});
+
 window.addEventListener("appinstalled", () => {
-  if (installBtn) installBtn.style.display = "none";
+  const btn = document.getElementById("installAppBtn");
+  if (btn) btn.style.display = "none";
   deferredInstallPrompt = null;
 });
 
 // Show button on iOS Safari so iPhone users also see installation instructions
+const installBtn = document.getElementById("installAppBtn");
 const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) && !window.MSStream;
 const isStandalone = window.matchMedia("(display-mode: standalone)").matches;
 if (isIOS && !isStandalone && installBtn) {
